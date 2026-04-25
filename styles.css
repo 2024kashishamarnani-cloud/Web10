@@ -1,0 +1,50 @@
+:root {
+  --bg-color: #f6eee8;
+  --text-color: #2e1f26;
+  --surface-color: #fff8f3;
+  --surface-alt: #f3dfd1;
+  --accent-color: #c87740;
+  --accent-dark: #2e1f26;
+  --muted-text: #6a4b3c;
+  --border-color: #e2c2ad;
+  --input-border: #cfa792;
+  --footer-bg: #2e1f26;
+  --button-text: #ffffff;
+  --shadow-color: rgba(46, 31, 38, 0.1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.dark-theme {
+  --bg-color: #2e1f26;
+  --text-color: #f9ece2;
+  --surface-color: #3a2a30;
+  --surface-alt: #4b3632;
+  --accent-color: #c87740;
+  --accent-dark: #f9ece2;
+  --muted-text: #d7b29a;
+  --border-color: #855b47;
+  --input-border: #9e725b;
+  --footer-bg: #22171c;
+  --button-text: #ffffff;
+  --shadow-color: rgba(0, 0, 0, 0.25);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
